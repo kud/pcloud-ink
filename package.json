@@ -39,7 +39,7 @@
     "access": "public"
   },
   "dependencies": {
-    "@kud/ink-ui": "0.47.0",
+    "@kud/ink-ui": "0.48.0",
     "ink-picture": "2.1.0",
     "open": "11.0.4"
   },
@@ -51,12 +51,12 @@
   "devDependencies": {
     "@kud/pcloud": "1.2.1",
     "@types/node": "26.6.12",
-    "@types/react": "19.3.3",
+    "@types/react": "19.3.4",
     "ink": "8.0.0",
     "ink-testing-library": "4.0.0",
     "react": "19.3.1",
     "tsup": "9.0.0",
-    "typescript": "7.0.2",
+    "typescript": "7.1.2",
     "vitest": "5.1.2"
   },
   "homepage": "https://kud.io/projects/pcloud-ink"
